@@ -1,0 +1,598 @@
+Transaction_ID,Customer_ID,Transaction_Date,Transaction_Type,Merchant,Category,Amount,Payment_Mode,Transaction_Status,Location,Year,Month,Day
+100000,4452,2023-01-01,Online,Walmart,Travel,4520.7,Debit Card,Approved,Jonesport,2023,1,1
+100022,3057,2023-01-01,Online,BestBuy,Groceries,4094.49,PayPal,Approved,West Kenneth,2023,1,1
+100026,4254,2023-01-02,Online,BestBuy,Travel,4054.78,Credit Card,Approved,Stevensmouth,2023,1,2
+100027,1719,2023-01-02,Online,Walmart,Entertainment,4471.68,UPI,Pending,Riveramouth,2023,1,2
+100034,2424,2023-01-02,Online,Target,Groceries,4074.73,PayPal,Approved,North Marytown,2023,1,2
+100045,2961,2023-01-02,Online,Target,Groceries,4156.79,UPI,Pending,Ashleyhaven,2023,1,2
+100070,4784,2023-01-03,Online,Target,Electronics,3425.56,PayPal,Declined,New Teresafurt,2023,1,3
+100072,3787,2023-01-04,Online,Walmart,Electronics,3755.97,Credit Card,Approved,Daniellefort,2023,1,4
+100076,3238,2023-01-04,Online,Apple Store,Electronics,3999.07,PayPal,Approved,North Ryan,2023,1,4
+100079,1391,2023-01-04,Online,Target,Entertainment,4634.83,UPI,Declined,Rogershaven,2023,1,4
+100092,3354,2023-01-04,Online,Apple Store,Entertainment,4643.83,Credit Card,Declined,Kellyland,2023,1,4
+100113,2701,2023-01-05,Online,Walmart,Electronics,4439.55,Credit Card,Approved,New Nicholashaven,2023,1,5
+100118,1496,2023-01-05,Online,BestBuy,Travel,3538.75,PayPal,Approved,Brooksmouth,2023,1,5
+100120,4518,2023-01-06,Online,Netflix,Electronics,3529.09,Debit Card,Approved,West John,2023,1,6
+100121,4513,2023-01-06,Online,Walmart,Dining,3722.03,Credit Card,Approved,South Scotthaven,2023,1,6
+100123,3678,2023-01-06,Online,Target,Dining,3714.06,Credit Card,Approved,Lake Javierland,2023,1,6
+100125,3113,2023-01-06,Online,Netflix,Entertainment,3603.82,UPI,Approved,West Jonathan,2023,1,6
+100155,3351,2023-01-07,Online,Target,Electronics,3075.07,Debit Card,Approved,Lake Aaronside,2023,1,7
+100170,1855,2023-01-08,Online,Apple Store,Dining,4298.4,UPI,Approved,Marytown,2023,1,8
+100174,2898,2023-01-08,Online,Amazon,Travel,3630.95,Credit Card,Approved,East Jonathanfurt,2023,1,8
+100176,2016,2023-01-08,Online,Target,Dining,3089.63,PayPal,Approved,East Kristenhaven,2023,1,8
+100180,3929,2023-01-08,Online,Uber,Travel,4947.09,UPI,Approved,Port Scottshire,2023,1,8
+100182,3574,2023-01-08,Online,Uber,Electronics,3036.72,PayPal,Approved,South Elizabethville,2023,1,8
+100187,4934,2023-01-08,Online,Walmart,Travel,3856.9,Debit Card,Approved,Lake Steven,2023,1,8
+100197,4154,2023-01-09,Online,Uber,Travel,4386.11,Unknown,Pending,East Melissafurt,2023,1,9
+100200,2340,2023-01-09,Online,Amazon,Dining,4456.24,Credit Card,Pending,Finleybury,2023,1,9
+100215,2146,2023-01-09,Online,BestBuy,Dining,4838.06,UPI,Approved,North Kelseytown,2023,1,9
+100224,2220,2023-01-10,Online,Target,Dining,3912.24,Credit Card,Approved,East Davidborough,2023,1,10
+100225,4799,2023-01-10,Online,Apple Store,Electronics,3738.61,Credit Card,Approved,East Jesusside,2023,1,10
+100251,4684,2023-01-11,Online,Walmart,Travel,3931.67,UPI,Approved,Nashfurt,2023,1,11
+100266,1496,2023-01-12,Online,Target,Electronics,4333.74,PayPal,Approved,Loritown,2023,1,12
+100270,2746,2023-01-12,Online,Target,Entertainment,3223.8,Debit Card,Approved,Acostahaven,2023,1,12
+100279,2049,2023-01-12,Online,Uber,Travel,4924.77,UPI,Approved,Ryanside,2023,1,12
+100283,4665,2023-01-12,Online,Amazon,Travel,4958.69,UPI,Approved,Lake Nicholeville,2023,1,12
+100291,3924,2023-01-13,Online,Walmart,Dining,3036.08,Credit Card,Approved,Martinezport,2023,1,13
+100303,4991,2023-01-13,Online,Uber,Dining,4469.48,Debit Card,Approved,South Virginia,2023,1,13
+100306,4590,2023-01-13,Online,Walmart,Dining,4445.82,PayPal,Approved,Gonzalesstad,2023,1,13
+100317,2163,2023-01-14,Online,Target,Dining,3706.17,Debit Card,Approved,Darrenport,2023,1,14
+100319,1813,2023-01-14,Online,Uber,Dining,4323.52,UPI,Approved,Carpenterfort,2023,1,14
+100321,4340,2023-01-14,Online,Apple Store,Travel,4266.8,Credit Card,Declined,Schneiderberg,2023,1,14
+100338,1310,2023-01-15,Online,Target,Entertainment,3124.19,Debit Card,Approved,East Jonathan,2023,1,15
+100343,2763,2023-01-15,Online,Target,Electronics,3099.85,PayPal,Approved,Popeberg,2023,1,15
+100356,2092,2023-01-15,Online,Uber,Clothing,3326.14,UPI,Approved,Wrightberg,2023,1,15
+100364,4479,2023-01-16,Online,Walmart,Clothing,3868.66,Credit Card,Approved,East Stevenmouth,2023,1,16
+100376,3324,2023-01-16,Online,Amazon,Entertainment,4603.82,UPI,Pending,North Jamesshire,2023,1,16
+100379,4684,2023-01-16,Online,Netflix,Entertainment,4043.27,UPI,Approved,Lake Ronaldberg,2023,1,16
+100387,2352,2023-01-17,Online,Walmart,Entertainment,3503.09,Credit Card,Approved,Kimport,2023,1,17
+100405,4812,2023-01-17,Online,Uber,Clothing,4406.27,Credit Card,Approved,Colemanmouth,2023,1,17
+100424,2621,2023-01-18,Online,Uber,Travel,3085.37,UPI,Approved,Josemouth,2023,1,18
+100429,3036,2023-01-18,Online,Walmart,Clothing,4261.5,UPI,Approved,Lisaton,2023,1,18
+100462,1699,2023-01-20,Online,BestBuy,Groceries,3546.4,Debit Card,Approved,North David,2023,1,20
+100464,2188,2023-01-20,Online,Netflix,Travel,3791.27,UPI,Approved,Spearstown,2023,1,20
+100471,3485,2023-01-20,Online,BestBuy,Travel,3019.56,UPI,Approved,West Aaronberg,2023,1,20
+100477,4429,2023-01-20,Online,Target,Travel,4923.44,UPI,Approved,Shannonside,2023,1,20
+100486,2987,2023-01-21,Online,Target,Travel,3816.37,UPI,Approved,Barryview,2023,1,21
+100503,1659,2023-01-21,Online,Apple Store,Dining,4892.89,Credit Card,Approved,South Johnmouth,2023,1,21
+100510,4120,2023-01-22,Online,Target,Travel,3021.36,PayPal,Approved,Lake Alejandro,2023,1,22
+100525,3131,2023-01-22,Online,Target,Electronics,4056.92,UPI,Approved,Saraburgh,2023,1,22
+100538,3228,2023-01-23,Online,Amazon,Dining,4946.89,Credit Card,Declined,Michelletown,2023,1,23
+100547,3095,2023-01-23,Online,Uber,Dining,3929.1,PayPal,Approved,Sandersside,2023,1,23
+100553,4331,2023-01-24,Online,BestBuy,Entertainment,3880.87,Debit Card,Approved,North Pamela,2023,1,24
+100558,4893,2023-01-24,Online,Target,Groceries,3287.47,Debit Card,Approved,Wrightport,2023,1,24
+100561,2701,2023-01-24,Online,Walmart,Entertainment,4489.61,Debit Card,Approved,Lake Erin,2023,1,24
+100562,1706,2023-01-24,Online,Uber,Travel,3508.98,Debit Card,Approved,North Nicole,2023,1,24
+100576,3620,2023-01-25,Online,Target,Electronics,3731.88,Credit Card,Approved,West Jeanetteborough,2023,1,25
+100584,3334,2023-01-25,Online,Amazon,Dining,4067.2,PayPal,Declined,Hahnborough,2023,1,25
+100588,4376,2023-01-25,Online,Walmart,Entertainment,3763.29,Debit Card,Approved,Lake Frank,2023,1,25
+100599,2187,2023-01-25,Online,Uber,Dining,3638.51,UPI,Approved,Angelaborough,2023,1,25
+100612,2822,2023-01-26,Online,Apple Store,Groceries,3428.2,Debit Card,Approved,West Brianmouth,2023,1,26
+100619,1988,2023-01-26,Online,Apple Store,Groceries,3572.72,PayPal,Declined,Christineton,2023,1,26
+100653,3003,2023-01-28,Online,Walmart,Clothing,3674.36,UPI,Approved,Davistown,2023,1,28
+100654,1508,2023-01-28,Online,Netflix,Dining,3623.88,UPI,Approved,Port Brandonside,2023,1,28
+100659,2262,2023-01-28,Online,Amazon,Clothing,4442.83,PayPal,Approved,East Mark,2023,1,28
+100660,1232,2023-01-28,Online,Walmart,Electronics,3556.55,PayPal,Approved,South Gabriellehaven,2023,1,28
+100674,1102,2023-01-29,Online,Amazon,Dining,3222.69,PayPal,Approved,Ramosville,2023,1,29
+100678,4247,2023-01-29,Online,Netflix,Travel,4504.49,Credit Card,Approved,Muellermouth,2023,1,29
+100698,3830,2023-01-30,Online,Uber,Travel,3210.79,UPI,Approved,South Jameston,2023,1,30
+100715,3080,2023-01-30,Online,Walmart,Groceries,3400.26,PayPal,Approved,Davisstad,2023,1,30
+100751,3541,2023-02-01,Online,Netflix,Groceries,4962.5,Debit Card,Declined,West Samanthahaven,2023,2,1
+100752,2722,2023-02-01,Online,Apple Store,Groceries,3100.8,Credit Card,Approved,Morganton,2023,2,1
+100764,3194,2023-02-01,Online,Uber,Travel,4303.62,Credit Card,Approved,East Judy,2023,2,1
+100777,4775,2023-02-02,Online,Target,Dining,4404.02,PayPal,Pending,West Amanda,2023,2,2
+100780,2174,2023-02-02,Online,Amazon,Entertainment,4468.64,UPI,Approved,South Gabrielchester,2023,2,2
+100782,3982,2023-02-02,Online,Netflix,Dining,4871.94,Debit Card,Approved,North Monica,2023,2,2
+100785,2318,2023-02-02,Online,BestBuy,Clothing,4195.2,PayPal,Approved,Matthewton,2023,2,2
+100792,1512,2023-02-03,Online,Uber,Clothing,3625.1,UPI,Approved,Pittmanmouth,2023,2,3
+100798,2639,2023-02-03,Online,Uber,Electronics,3326.46,Credit Card,Approved,South Holly,2023,2,3
+100800,4778,2023-02-03,Online,Uber,Dining,3672.74,Debit Card,Approved,Spencerfort,2023,2,3
+100805,1782,2023-02-03,Online,Netflix,Entertainment,3890.91,PayPal,Approved,Knappfort,2023,2,3
+100814,3031,2023-02-03,Online,BestBuy,Groceries,3659.91,PayPal,Declined,West Parkerport,2023,2,3
+100831,3520,2023-02-04,Online,Amazon,Travel,3955.09,PayPal,Approved,Port Tiffanyburgh,2023,2,4
+100836,4845,2023-02-04,Online,Netflix,Groceries,4199.65,UPI,Declined,Mccannbury,2023,2,4
+100837,3228,2023-02-04,Online,Walmart,Groceries,3628.89,Debit Card,Approved,East Gregorybury,2023,2,4
+100851,1245,2023-02-05,Online,Netflix,Entertainment,4040.92,PayPal,Approved,Andersonbury,2023,2,5
+100861,2328,2023-02-05,Online,Amazon,Travel,3561.93,PayPal,Approved,Dominicview,2023,2,5
+100895,3951,2023-02-07,Online,BestBuy,Entertainment,4369.43,UPI,Approved,West John,2023,2,7
+100921,4294,2023-02-08,Online,Amazon,Groceries,3468.45,Debit Card,Approved,New Timothyport,2023,2,8
+100922,3593,2023-02-08,Online,Walmart,Travel,4761.09,Credit Card,Approved,Leeside,2023,2,8
+100927,3449,2023-02-08,Online,Amazon,Dining,3809.41,PayPal,Approved,Kristinport,2023,2,8
+100946,3400,2023-02-09,Online,Amazon,Travel,3217.0,Credit Card,Approved,South Sarahmouth,2023,2,9
+100962,4753,2023-02-10,Online,Uber,Dining,3309.68,PayPal,Approved,South Williebury,2023,2,10
+100964,4001,2023-02-10,Online,Walmart,Dining,3142.79,Debit Card,Approved,East Daniel,2023,2,10
+100967,1346,2023-02-10,Online,Target,Groceries,4806.38,Debit Card,Approved,Peterton,2023,2,10
+100975,1323,2023-02-10,Online,Netflix,Electronics,4395.02,PayPal,Approved,North Jennifer,2023,2,10
+100986,3352,2023-02-11,Online,Target,Clothing,3457.97,UPI,Approved,Dunlapmouth,2023,2,11
+100994,2433,2023-02-11,Online,Amazon,Entertainment,3154.55,Credit Card,Approved,South Frederickbury,2023,2,11
+100999,4248,2023-02-11,Online,Netflix,Clothing,3044.92,Credit Card,Approved,East Mercedestown,2023,2,11
+101004,3276,2023-02-11,Online,BestBuy,Dining,3135.54,Debit Card,Approved,Kochborough,2023,2,11
+101011,2690,2023-02-12,Online,BestBuy,Clothing,3402.76,UPI,Approved,Port Trevor,2023,2,12
+101025,4542,2023-02-12,Online,Target,Clothing,4831.38,Debit Card,Declined,Rodriguezborough,2023,2,12
+101027,4510,2023-02-12,Online,Walmart,Clothing,4081.54,PayPal,Approved,North Heather,2023,2,12
+101036,4087,2023-02-13,Online,Walmart,Electronics,3369.21,PayPal,Approved,Port Tyler,2023,2,13
+101056,2932,2023-02-14,Online,Amazon,Entertainment,4650.91,Credit Card,Approved,New Shelbyshire,2023,2,14
+101058,4313,2023-02-14,Online,Walmart,Dining,4132.13,Credit Card,Approved,Smithland,2023,2,14
+101100,3121,2023-02-15,Online,BestBuy,Entertainment,4090.01,Credit Card,Declined,West Josefort,2023,2,15
+101114,4265,2023-02-16,Online,Uber,Groceries,4636.05,UPI,Approved,Leechester,2023,2,16
+101123,1645,2023-02-16,Online,Netflix,Entertainment,4690.14,Credit Card,Approved,Port Joshua,2023,2,16
+101126,1981,2023-02-16,Online,BestBuy,Clothing,4670.58,UPI,Approved,Paulbury,2023,2,16
+101129,3992,2023-02-17,Online,Apple Store,Entertainment,4082.73,Debit Card,Approved,Wagnermouth,2023,2,17
+101143,4557,2023-02-17,Online,Apple Store,Travel,3338.65,Credit Card,Approved,Lake Belindafort,2023,2,17
+101149,3976,2023-02-17,Online,Target,Entertainment,3599.45,UPI,Pending,Lake Jillton,2023,2,17
+101159,2245,2023-02-18,Online,Walmart,Electronics,4077.29,UPI,Approved,West Brandon,2023,2,18
+101166,2961,2023-02-18,Online,BestBuy,Dining,3346.32,PayPal,Approved,Kleinhaven,2023,2,18
+101183,4745,2023-02-19,Online,Apple Store,Electronics,3094.7,Debit Card,Pending,Garciamouth,2023,2,19
+101189,2781,2023-02-19,Online,Uber,Electronics,3911.0,Credit Card,Approved,Grayfurt,2023,2,19
+101191,4856,2023-02-19,Online,Netflix,Entertainment,4077.04,Credit Card,Approved,Anthonytown,2023,2,19
+101205,1272,2023-02-20,Online,Uber,Electronics,4092.24,Credit Card,Approved,Lake Kellyborough,2023,2,20
+101216,4865,2023-02-20,Online,Uber,Groceries,3366.16,Debit Card,Approved,West Laura,2023,2,20
+101224,4811,2023-02-21,Online,Walmart,Entertainment,4711.74,Credit Card,Approved,Janicemouth,2023,2,21
+101226,3700,2023-02-21,Online,Walmart,Travel,4538.26,UPI,Approved,West Tony,2023,2,21
+101229,4199,2023-02-21,Online,Walmart,Entertainment,4316.9,PayPal,Approved,Mayermouth,2023,2,21
+101240,4739,2023-02-21,Online,Uber,Dining,3035.93,Debit Card,Approved,New Ericstad,2023,2,21
+101243,2078,2023-02-21,Online,Netflix,Dining,3956.75,PayPal,Approved,East Nicolebury,2023,2,21
+101244,3467,2023-02-21,Online,Walmart,Groceries,3175.74,Debit Card,Approved,South James,2023,2,21
+101255,3753,2023-02-22,Online,Target,Travel,3333.49,PayPal,Approved,Lake Danielle,2023,2,22
+101259,1593,2023-02-22,Online,Netflix,Electronics,3906.65,PayPal,Approved,West Elizabeth,2023,2,22
+101276,4256,2023-02-23,Online,BestBuy,Entertainment,3765.88,Credit Card,Approved,Lake Shannon,2023,2,23
+101282,3878,2023-02-23,Online,Apple Store,Entertainment,4903.52,UPI,Approved,Shawville,2023,2,23
+101284,4302,2023-02-23,Online,Walmart,Entertainment,3624.69,PayPal,Approved,Port Michele,2023,2,23
+101317,2796,2023-02-24,Online,Walmart,Travel,4111.85,Credit Card,Approved,Burtonport,2023,2,24
+101336,2896,2023-02-25,Online,Apple Store,Travel,4104.27,Debit Card,Approved,Fosterview,2023,2,25
+101347,3994,2023-02-26,Online,Netflix,Entertainment,4149.33,PayPal,Declined,East Jeffreybury,2023,2,26
+101381,2121,2023-02-27,Online,Netflix,Electronics,3516.45,PayPal,Approved,Hartport,2023,2,27
+101383,4334,2023-02-27,Online,Walmart,Dining,3806.97,Credit Card,Declined,Michaelhaven,2023,2,27
+101390,1296,2023-02-27,Online,Apple Store,Dining,3544.42,Credit Card,Approved,Martinezmouth,2023,2,27
+101391,4264,2023-02-27,Online,Apple Store,Dining,3134.18,Credit Card,Approved,Jamesland,2023,2,27
+101397,2124,2023-02-28,Online,Target,Travel,3943.22,Debit Card,Approved,Payneburgh,2023,2,28
+101403,1043,2023-02-28,Online,BestBuy,Travel,4273.37,Debit Card,Approved,Spencefort,2023,2,28
+101415,4304,2023-02-28,Online,Target,Travel,4214.51,PayPal,Approved,East Kevin,2023,2,28
+101425,4936,2023-03-01,Online,Uber,Groceries,3900.97,Credit Card,Approved,Lake Megan,2023,3,1
+101430,2740,2023-03-01,Online,Walmart,Groceries,3538.72,Debit Card,Approved,Paulmouth,2023,3,1
+101431,3134,2023-03-01,Online,Amazon,Travel,3409.62,UPI,Declined,Lake Maureen,2023,3,1
+101435,3962,2023-03-01,Online,Apple Store,Clothing,3750.51,Debit Card,Approved,New Jessica,2023,3,1
+101438,4232,2023-03-01,Online,Walmart,Dining,4719.04,Credit Card,Approved,Port Christian,2023,3,1
+101457,3957,2023-03-02,Online,Target,Clothing,4777.01,Debit Card,Approved,Port Pamelaview,2023,3,2
+101458,3417,2023-03-02,Online,BestBuy,Electronics,4989.76,PayPal,Approved,Harperborough,2023,3,2
+101461,3943,2023-03-02,Online,Netflix,Groceries,4815.99,Debit Card,Approved,Andrewtown,2023,3,2
+101475,2441,2023-03-03,Online,BestBuy,Electronics,4568.78,UPI,Approved,Hannahburgh,2023,3,3
+101477,4055,2023-03-03,Online,Netflix,Dining,3467.04,PayPal,Approved,Lake Laura,2023,3,3
+101483,1355,2023-03-03,Online,Uber,Travel,4656.83,Credit Card,Approved,Charlesview,2023,3,3
+101484,2403,2023-03-03,Online,Apple Store,Groceries,4254.22,UPI,Approved,Lambertmouth,2023,3,3
+101487,2891,2023-03-03,Online,Netflix,Electronics,3995.96,Debit Card,Approved,North Terrifort,2023,3,3
+101491,2281,2023-03-04,Online,Amazon,Groceries,3736.42,PayPal,Approved,Vancetown,2023,3,4
+101493,2409,2023-03-04,Online,Walmart,Electronics,4976.1,UPI,Approved,New Susanchester,2023,3,4
+101495,2030,2023-03-04,Online,Uber,Dining,3820.94,PayPal,Approved,West Tiffany,2023,3,4
+101502,2817,2023-03-04,Online,BestBuy,Electronics,4448.14,PayPal,Approved,Michaelburgh,2023,3,4
+101506,2765,2023-03-04,Online,Uber,Electronics,4646.62,PayPal,Approved,Lake Laurenfurt,2023,3,4
+101511,1138,2023-03-04,Online,BestBuy,Dining,4396.11,PayPal,Approved,North Edward,2023,3,4
+101530,1477,2023-03-05,Online,Walmart,Entertainment,4481.3,Debit Card,Approved,Madisonview,2023,3,5
+101549,1748,2023-03-06,Online,Target,Travel,3806.72,UPI,Approved,Keithfort,2023,3,6
+101557,1703,2023-03-06,Online,Walmart,Clothing,3753.05,Debit Card,Pending,Ponceview,2023,3,6
+101560,3708,2023-03-07,Online,BestBuy,Groceries,4328.86,Credit Card,Approved,North Joelland,2023,3,7
+101564,2441,2023-03-07,Online,Walmart,Clothing,3571.11,PayPal,Pending,New Jeffrey,2023,3,7
+101574,2590,2023-03-07,Online,Walmart,Travel,3448.46,PayPal,Approved,West Lorihaven,2023,3,7
+101575,1321,2023-03-07,Online,Target,Travel,4987.09,PayPal,Approved,Robertberg,2023,3,7
+101586,3255,2023-03-08,Online,BestBuy,Electronics,4716.05,Credit Card,Declined,Rebeccaton,2023,3,8
+101595,1828,2023-03-08,Online,BestBuy,Groceries,4229.23,Debit Card,Approved,North Mary,2023,3,8
+101609,3664,2023-03-09,Online,Apple Store,Groceries,3343.06,PayPal,Approved,New Toddtown,2023,3,9
+101624,4418,2023-03-09,Online,Amazon,Groceries,4822.43,UPI,Approved,Potterview,2023,3,9
+101627,2469,2023-03-09,Online,Amazon,Clothing,3056.14,Debit Card,Approved,Masonshire,2023,3,9
+101628,2696,2023-03-09,Online,Apple Store,Groceries,3963.86,PayPal,Approved,Davisborough,2023,3,9
+101642,4477,2023-03-10,Online,Netflix,Groceries,3968.54,UPI,Approved,Gonzalezhaven,2023,3,10
+101658,3031,2023-03-11,Online,Apple Store,Clothing,4980.56,UPI,Approved,Jonathanview,2023,3,11
+101659,4627,2023-03-11,Online,Netflix,Clothing,4069.62,Credit Card,Approved,Juanbury,2023,3,11
+101678,1653,2023-03-11,Online,Amazon,Travel,3383.52,Credit Card,Approved,North Daniellemouth,2023,3,11
+101687,2769,2023-03-12,Online,Amazon,Travel,4669.79,Debit Card,Approved,West Jamesland,2023,3,12
+101690,2758,2023-03-12,Online,Netflix,Clothing,4156.73,UPI,Approved,Tiffanyton,2023,3,12
+101692,3553,2023-03-12,Online,Target,Travel,4932.13,Debit Card,Pending,Browningburgh,2023,3,12
+101697,1299,2023-03-12,Online,Uber,Electronics,4193.21,PayPal,Approved,East Kelseyville,2023,3,12
+101715,3947,2023-03-13,Online,Uber,Entertainment,4936.23,PayPal,Approved,Port Davidmouth,2023,3,13
+101720,3022,2023-03-13,Online,BestBuy,Travel,3196.71,UPI,Declined,Beckerborough,2023,3,13
+101725,1835,2023-03-13,Online,Apple Store,Travel,4914.51,Credit Card,Approved,Christopherchester,2023,3,13
+101728,3588,2023-03-14,Online,BestBuy,Dining,4877.07,UPI,Approved,East Vincentside,2023,3,14
+101741,1028,2023-03-14,Online,Amazon,Travel,3768.52,UPI,Approved,Danaland,2023,3,14
+101757,4149,2023-03-15,Online,Uber,Groceries,3287.51,UPI,Approved,New Nicholasville,2023,3,15
+101764,2679,2023-03-15,Online,Amazon,Clothing,3338.75,Credit Card,Approved,Christopherberg,2023,3,15
+101769,1334,2023-03-15,Online,Target,Travel,3752.81,Credit Card,Approved,Port Elizabethport,2023,3,15
+101771,1523,2023-03-15,Online,Netflix,Entertainment,4223.63,Credit Card,Approved,Tiffanybury,2023,3,15
+101773,3342,2023-03-15,Online,BestBuy,Entertainment,3209.85,Debit Card,Declined,Grantbury,2023,3,15
+101784,4951,2023-03-16,Online,BestBuy,Entertainment,3468.36,UPI,Approved,West Nicholasburgh,2023,3,16
+101789,1976,2023-03-16,Online,Netflix,Dining,4066.29,Credit Card,Approved,West Tim,2023,3,16
+101800,2694,2023-03-17,Online,BestBuy,Dining,4668.83,Debit Card,Approved,Coxmouth,2023,3,17
+101801,4298,2023-03-17,Online,Netflix,Dining,4354.34,UPI,Approved,South Christopher,2023,3,17
+101821,3609,2023-03-17,Online,Netflix,Electronics,4464.85,Debit Card,Approved,Port Susan,2023,3,17
+101827,3388,2023-03-18,Online,Amazon,Dining,3481.6,Credit Card,Approved,Tonyamouth,2023,3,18
+101836,4731,2023-03-18,Online,Walmart,Clothing,3029.43,Credit Card,Approved,Friedmanside,2023,3,18
+101841,3783,2023-03-18,Online,Netflix,Electronics,4357.63,PayPal,Approved,North Michelleton,2023,3,18
+101847,4073,2023-03-18,Online,Netflix,Travel,3836.0,PayPal,Approved,New Xavier,2023,3,18
+101857,2593,2023-03-19,Online,Apple Store,Dining,4706.18,Debit Card,Approved,West Justinton,2023,3,19
+101859,1044,2023-03-19,Online,BestBuy,Dining,3192.07,UPI,Pending,Vargasbury,2023,3,19
+101879,2471,2023-03-20,Online,Netflix,Clothing,3660.01,Credit Card,Approved,New Emilyland,2023,3,20
+101898,4663,2023-03-21,Online,Netflix,Groceries,3040.5,PayPal,Approved,Port James,2023,3,21
+101903,4766,2023-03-21,Online,Amazon,Dining,4773.98,PayPal,Approved,Craigberg,2023,3,21
+101908,1484,2023-03-21,Online,Target,Groceries,3592.0,PayPal,Approved,Knightport,2023,3,21
+101912,1388,2023-03-21,Online,BestBuy,Groceries,3486.8,UPI,Approved,East Jordanbury,2023,3,21
+101929,1322,2023-03-22,Online,Apple Store,Dining,4656.56,Debit Card,Approved,South Jamesville,2023,3,22
+101937,4169,2023-03-22,Online,BestBuy,Travel,4393.53,Credit Card,Approved,Katherinefurt,2023,3,22
+101950,2006,2023-03-23,Online,Target,Clothing,3670.44,Debit Card,Declined,New Taraborough,2023,3,23
+101964,1746,2023-03-23,Online,Apple Store,Travel,4768.17,PayPal,Declined,East Kimberly,2023,3,23
+101967,3181,2023-03-23,Online,Uber,Groceries,4187.89,UPI,Pending,West Christineshire,2023,3,23
+101970,3879,2023-03-24,Online,Target,Travel,3855.46,PayPal,Approved,Perkinschester,2023,3,24
+101982,1414,2023-03-24,Online,Netflix,Groceries,4730.08,PayPal,Approved,Bennettstad,2023,3,24
+101992,3564,2023-03-25,Online,Netflix,Entertainment,3994.01,PayPal,Approved,Lake Tonya,2023,3,25
+102001,4622,2023-03-25,Online,Apple Store,Electronics,4003.17,PayPal,Declined,Wrightberg,2023,3,25
+102011,2249,2023-03-25,Online,Target,Entertainment,3603.52,PayPal,Approved,West Dawnside,2023,3,25
+102016,3290,2023-03-26,Online,Amazon,Groceries,4431.08,UPI,Approved,Smithberg,2023,3,26
+102019,1224,2023-03-26,Online,Walmart,Electronics,4376.05,UPI,Approved,Joefurt,2023,3,26
+102031,2674,2023-03-26,Online,Amazon,Entertainment,3008.38,Credit Card,Approved,Lindabury,2023,3,26
+102059,1638,2023-03-27,Online,Apple Store,Entertainment,3825.74,Debit Card,Approved,Lake Angelhaven,2023,3,27
+102061,1747,2023-03-27,Online,BestBuy,Clothing,4057.11,Credit Card,Approved,Millerton,2023,3,27
+102065,2270,2023-03-28,Online,Walmart,Electronics,3634.95,Debit Card,Approved,Wesleyport,2023,3,28
+102070,3996,2023-03-28,Online,BestBuy,Entertainment,4431.71,UPI,Approved,West Markton,2023,3,28
+102076,3403,2023-03-28,Online,Uber,Entertainment,3124.08,Debit Card,Approved,Danielleview,2023,3,28
+102092,3987,2023-03-29,Online,Amazon,Clothing,3053.31,Debit Card,Declined,South Christianborough,2023,3,29
+102104,4183,2023-03-29,Online,Uber,Electronics,3681.32,UPI,Declined,West Janice,2023,3,29
+102105,4546,2023-03-29,Online,Walmart,Groceries,3267.84,Debit Card,Approved,Alvarezshire,2023,3,29
+102107,2812,2023-03-29,Online,Amazon,Clothing,4661.29,PayPal,Approved,East Beckyland,2023,3,29
+102111,3705,2023-03-29,Online,Apple Store,Dining,3433.37,Credit Card,Approved,Ryanside,2023,3,29
+102118,2849,2023-03-30,Online,BestBuy,Travel,4425.98,Credit Card,Pending,West James,2023,3,30
+102124,4351,2023-03-30,Online,Apple Store,Electronics,3297.69,Debit Card,Approved,West Michellefort,2023,3,30
+102127,3595,2023-03-30,Online,Apple Store,Groceries,3988.3,Credit Card,Pending,Markmouth,2023,3,30
+102138,4713,2023-03-31,Online,Walmart,Electronics,3843.98,PayPal,Approved,Erinton,2023,3,31
+102144,4061,2023-03-31,Online,Netflix,Entertainment,4400.65,Debit Card,Approved,Hernandezfurt,2023,3,31
+102151,4909,2023-03-31,Online,Target,Travel,4517.09,Credit Card,Approved,West Kimberly,2023,3,31
+102152,2146,2023-03-31,Online,Target,Dining,3118.09,PayPal,Approved,South Beverly,2023,3,31
+102155,2603,2023-03-31,Online,Walmart,Clothing,3918.92,UPI,Approved,North Sandrashire,2023,3,31
+102162,3064,2023-04-01,Online,Amazon,Dining,4840.44,Credit Card,Approved,Lake Elizabeth,2023,4,1
+102180,3328,2023-04-01,Online,Netflix,Groceries,3280.88,Credit Card,Approved,New Michael,2023,4,1
+102186,3859,2023-04-02,Online,BestBuy,Electronics,4190.63,Debit Card,Approved,Lake Shannon,2023,4,2
+102194,2038,2023-04-02,Online,Uber,Travel,4007.64,UPI,Approved,West Danielleshire,2023,4,2
+102201,3973,2023-04-02,Online,Walmart,Dining,3420.47,PayPal,Approved,Jamesfurt,2023,4,2
+102213,3392,2023-04-03,Online,Walmart,Travel,4656.56,Credit Card,Approved,Johnsonberg,2023,4,3
+102221,4313,2023-04-03,Online,Uber,Travel,3412.67,PayPal,Approved,Grimesstad,2023,4,3
+102225,1314,2023-04-03,Online,Target,Dining,3706.08,UPI,Approved,Collinsburgh,2023,4,3
+102231,3709,2023-04-03,Online,Target,Entertainment,4820.18,PayPal,Approved,North Christopher,2023,4,3
+102246,1973,2023-04-04,Online,Uber,Dining,4799.67,UPI,Approved,West Erikfurt,2023,4,4
+102251,3829,2023-04-04,Online,Apple Store,Electronics,4179.47,Credit Card,Pending,Andersonborough,2023,4,4
+102259,3615,2023-04-05,Online,Amazon,Groceries,3663.42,UPI,Approved,Smithbury,2023,4,5
+102269,4008,2023-04-05,Online,BestBuy,Electronics,4198.34,UPI,Approved,Wilsonview,2023,4,5
+102270,3949,2023-04-05,Online,Amazon,Clothing,3355.59,Debit Card,Approved,Christinamouth,2023,4,5
+102271,4243,2023-04-05,Online,Walmart,Dining,3167.93,Debit Card,Approved,Kevinland,2023,4,5
+102272,4722,2023-04-05,Online,Netflix,Electronics,4636.14,PayPal,Approved,West Nancy,2023,4,5
+102282,4996,2023-04-06,Online,Amazon,Electronics,4557.89,Debit Card,Pending,West Sandra,2023,4,6
+102292,1906,2023-04-06,Online,Apple Store,Clothing,4642.28,PayPal,Approved,Lake Jose,2023,4,6
+102300,1993,2023-04-06,Online,Target,Dining,3234.45,PayPal,Approved,Lake Brandonview,2023,4,6
+102305,2441,2023-04-07,Online,Netflix,Clothing,3981.68,UPI,Declined,Zacharystad,2023,4,7
+102308,1818,2023-04-07,Online,Amazon,Clothing,4854.58,Debit Card,Approved,Hernandeztown,2023,4,7
+102310,3823,2023-04-07,Online,Apple Store,Entertainment,4031.83,PayPal,Approved,West Chad,2023,4,7
+102314,1903,2023-04-07,Online,Uber,Electronics,4845.3,PayPal,Approved,Port Catherine,2023,4,7
+102326,3591,2023-04-07,Online,Walmart,Electronics,3053.87,PayPal,Approved,East Ryan,2023,4,7
+102330,2506,2023-04-08,Online,BestBuy,Clothing,3543.19,Credit Card,Approved,Lake Amy,2023,4,8
+102336,4290,2023-04-08,Online,Uber,Travel,3718.26,UPI,Declined,Port Russellfurt,2023,4,8
+102345,1337,2023-04-08,Online,BestBuy,Travel,3290.72,UPI,Approved,West Susanland,2023,4,8
+102346,4102,2023-04-08,Online,Walmart,Dining,4678.16,UPI,Approved,New Kevinbury,2023,4,8
+102351,1109,2023-04-08,Online,Walmart,Travel,4026.59,Debit Card,Approved,Port Lauratown,2023,4,8
+102352,2306,2023-04-09,Online,BestBuy,Clothing,3913.57,UPI,Declined,Lake Joseton,2023,4,9
+102354,2285,2023-04-09,Online,Walmart,Dining,4576.88,Credit Card,Approved,Mckinneyton,2023,4,9
+102356,1121,2023-04-09,Online,Uber,Groceries,4018.7,UPI,Approved,New Cherylland,2023,4,9
+102358,3181,2023-04-09,Online,Amazon,Dining,4298.88,UPI,Approved,Cartermouth,2023,4,9
+102362,4628,2023-04-09,Online,BestBuy,Dining,4148.95,Credit Card,Approved,Port Carolyn,2023,4,9
+102365,3802,2023-04-09,Online,BestBuy,Dining,4104.57,PayPal,Pending,Port Hannahville,2023,4,9
+102368,3061,2023-04-09,Online,Target,Groceries,4569.26,Debit Card,Approved,Tonyahaven,2023,4,9
+102401,2942,2023-04-11,Online,Netflix,Dining,4982.44,PayPal,Pending,Jamesburgh,2023,4,11
+102422,1117,2023-04-11,Online,Uber,Dining,4634.63,Credit Card,Approved,South Steven,2023,4,11
+102429,4520,2023-04-12,Online,Uber,Groceries,4510.35,Credit Card,Approved,South Christopherview,2023,4,12
+102447,2331,2023-04-12,Online,Target,Dining,3652.34,PayPal,Approved,East Tamara,2023,4,12
+102448,3676,2023-04-13,Online,Apple Store,Entertainment,3207.17,PayPal,Approved,Lake Sarahland,2023,4,13
+102466,1204,2023-04-13,Online,Uber,Travel,4599.65,Credit Card,Declined,East Charles,2023,4,13
+102484,4116,2023-04-14,Online,Target,Entertainment,4088.47,UPI,Approved,Lake Maryport,2023,4,14
+102495,4885,2023-04-14,Online,Amazon,Clothing,3571.47,Debit Card,Approved,Ayalashire,2023,4,14
+102497,3131,2023-04-15,Online,Uber,Dining,3011.68,Debit Card,Approved,New John,2023,4,15
+102517,2277,2023-04-15,Online,Netflix,Clothing,3275.21,PayPal,Declined,Michellestad,2023,4,15
+102519,3824,2023-04-15,Online,Apple Store,Entertainment,3904.01,PayPal,Approved,West Nicoleton,2023,4,15
+102549,1950,2023-04-17,Online,Target,Electronics,3826.25,Debit Card,Approved,East Katherineborough,2023,4,17
+102558,3046,2023-04-17,Online,BestBuy,Groceries,4304.46,UPI,Approved,North Lauratown,2023,4,17
+102566,1919,2023-04-17,Online,Target,Groceries,4656.74,Credit Card,Approved,Robbinschester,2023,4,17
+102587,2156,2023-04-18,Online,Amazon,Entertainment,3419.56,Debit Card,Declined,Jenniferside,2023,4,18
+102588,1776,2023-04-18,Online,Apple Store,Dining,3684.87,PayPal,Approved,New Jeffreyside,2023,4,18
+102589,2675,2023-04-18,Online,Netflix,Clothing,3467.22,Credit Card,Approved,Martinview,2023,4,18
+102590,3142,2023-04-18,Online,Walmart,Electronics,4440.25,Debit Card,Approved,North Jacobstad,2023,4,18
+102591,3163,2023-04-18,Online,Walmart,Travel,4174.56,Credit Card,Approved,Leahside,2023,4,18
+102592,1000,2023-04-19,Online,Amazon,Electronics,3324.12,UPI,Declined,West Joshua,2023,4,19
+102608,3156,2023-04-19,Online,Walmart,Groceries,3655.03,Debit Card,Pending,Lake Rachel,2023,4,19
+102623,1809,2023-04-20,Online,Apple Store,Entertainment,4128.78,Debit Card,Approved,North Andres,2023,4,20
+102663,2394,2023-04-21,Online,Uber,Dining,4389.03,UPI,Approved,Alyssaville,2023,4,21
+102671,2591,2023-04-22,Online,Apple Store,Entertainment,4133.7,Credit Card,Approved,Robinsonburgh,2023,4,22
+102675,3132,2023-04-22,Online,Apple Store,Groceries,4223.29,PayPal,Approved,Lake William,2023,4,22
+102693,4035,2023-04-23,Online,Walmart,Travel,4944.5,Credit Card,Pending,Parkerborough,2023,4,23
+102694,3365,2023-04-23,Online,Walmart,Clothing,3791.57,Debit Card,Approved,West Brent,2023,4,23
+102719,4881,2023-04-24,Online,BestBuy,Clothing,4857.58,Credit Card,Approved,Johnsonport,2023,4,24
+102723,1791,2023-04-24,Online,Apple Store,Entertainment,3400.17,Debit Card,Approved,North Jackie,2023,4,24
+102726,4281,2023-04-24,Online,Uber,Groceries,4959.17,Credit Card,Approved,Darlenefurt,2023,4,24
+102737,2243,2023-04-25,Online,Target,Clothing,4764.36,Credit Card,Approved,Seanport,2023,4,25
+102747,1307,2023-04-25,Online,Apple Store,Entertainment,4901.09,PayPal,Approved,Skinnermouth,2023,4,25
+102774,1943,2023-04-26,Online,BestBuy,Entertainment,4093.44,Debit Card,Declined,Port Autumntown,2023,4,26
+102778,3387,2023-04-26,Online,Amazon,Travel,4490.56,Credit Card,Declined,Kristinaland,2023,4,26
+102782,3967,2023-04-26,Online,Amazon,Electronics,3262.51,PayPal,Approved,New Stacey,2023,4,26
+102789,2171,2023-04-27,Online,Target,Electronics,3287.82,UPI,Approved,North Tina,2023,4,27
+102804,3513,2023-04-27,Online,Amazon,Electronics,4413.09,Credit Card,Approved,Bradleystad,2023,4,27
+102810,3540,2023-04-28,Online,BestBuy,Entertainment,3313.3,Credit Card,Approved,Port Jessicafurt,2023,4,28
+102817,2754,2023-04-28,Online,Amazon,Dining,4314.5,UPI,Declined,Port Valeriebury,2023,4,28
+102819,3454,2023-04-28,Online,Amazon,Dining,3212.93,UPI,Approved,West Elizabethview,2023,4,28
+102820,2664,2023-04-28,Online,Uber,Electronics,3600.0,Debit Card,Approved,Jordantown,2023,4,28
+102822,4453,2023-04-28,Online,Amazon,Electronics,3107.17,UPI,Pending,North Erica,2023,4,28
+102832,2963,2023-04-29,Online,Amazon,Entertainment,4034.9,Debit Card,Approved,Michaelchester,2023,4,29
+102839,2538,2023-04-29,Online,Amazon,Dining,3530.77,PayPal,Approved,New Pamelaland,2023,4,29
+102858,1028,2023-04-30,Online,Walmart,Entertainment,4790.14,Debit Card,Approved,Gutierrezland,2023,4,30
+102875,3519,2023-04-30,Online,Target,Clothing,4532.29,Debit Card,Approved,Laurenbury,2023,4,30
+102878,4227,2023-04-30,Online,BestBuy,Dining,3959.19,UPI,Declined,Cummingsborough,2023,4,30
+102880,2957,2023-05-01,Online,Uber,Dining,3947.75,PayPal,Approved,Ericburgh,2023,5,1
+102888,1410,2023-05-01,Online,Apple Store,Dining,3166.64,Debit Card,Approved,Port Christopher,2023,5,1
+102901,3003,2023-05-01,Online,Amazon,Entertainment,3507.46,Credit Card,Approved,South Amanda,2023,5,1
+102903,2692,2023-05-01,Online,Amazon,Dining,4264.23,Credit Card,Approved,East Connie,2023,5,1
+102910,1406,2023-05-02,Online,Target,Clothing,4592.88,PayPal,Approved,South Markchester,2023,5,2
+102922,4213,2023-05-02,Online,Uber,Clothing,4525.6,UPI,Approved,Banksberg,2023,5,2
+102929,1630,2023-05-03,Online,Amazon,Dining,4283.89,Debit Card,Approved,Jacksonfurt,2023,5,3
+102936,3047,2023-05-03,Online,Netflix,Groceries,3108.4,UPI,Approved,Bruceland,2023,5,3
+102944,3531,2023-05-03,Online,BestBuy,Groceries,3291.75,Debit Card,Approved,Breannabury,2023,5,3
+102948,1926,2023-05-03,Online,Uber,Entertainment,4508.88,UPI,Approved,Odonnellport,2023,5,3
+102949,1031,2023-05-03,Online,Netflix,Electronics,3040.97,Debit Card,Approved,East Carla,2023,5,3
+102958,2865,2023-05-04,Online,Amazon,Dining,3800.17,UPI,Approved,North Marissatown,2023,5,4
+102959,3899,2023-05-04,Online,Walmart,Groceries,3153.9,Credit Card,Approved,Hilltown,2023,5,4
+102971,1091,2023-05-04,Online,Amazon,Travel,3588.99,Debit Card,Approved,Christytown,2023,5,4
+102985,4874,2023-05-05,Online,Uber,Travel,4068.23,UPI,Approved,Ronaldville,2023,5,5
+103017,2929,2023-05-06,Online,Target,Groceries,3832.13,Credit Card,Approved,North Richard,2023,5,6
+103021,3542,2023-05-06,Online,Apple Store,Dining,4818.07,Debit Card,Approved,Port Haley,2023,5,6
+103022,2540,2023-05-06,Online,BestBuy,Clothing,3464.01,Credit Card,Approved,Port Adriana,2023,5,6
+103033,2541,2023-05-07,Online,BestBuy,Groceries,3691.96,Credit Card,Approved,Elizabethfort,2023,5,7
+103038,2996,2023-05-07,Online,Uber,Groceries,3230.88,Debit Card,Approved,Aliciafurt,2023,5,7
+103075,3988,2023-05-09,Online,Walmart,Travel,4187.02,Credit Card,Approved,Robertborough,2023,5,9
+103103,2494,2023-05-10,Online,Amazon,Groceries,3548.51,Debit Card,Approved,West Nancy,2023,5,10
+103105,4189,2023-05-10,Online,Amazon,Travel,3445.8,Debit Card,Approved,South Robertshire,2023,5,10
+103113,1576,2023-05-10,Online,Netflix,Dining,4117.45,UPI,Approved,Cartermouth,2023,5,10
+103120,3009,2023-05-11,Online,Amazon,Entertainment,4298.31,Debit Card,Declined,Victorshire,2023,5,11
+103130,4499,2023-05-11,Online,BestBuy,Entertainment,3615.09,PayPal,Approved,North Michaelhaven,2023,5,11
+103139,4211,2023-05-11,Online,BestBuy,Dining,4344.38,PayPal,Approved,North Christopherfort,2023,5,11
+103157,4595,2023-05-12,Online,BestBuy,Travel,4015.8,UPI,Approved,Carterchester,2023,5,12
+103159,4734,2023-05-12,Online,Walmart,Clothing,3385.72,PayPal,Approved,Bookerhaven,2023,5,12
+103165,4754,2023-05-12,Online,Walmart,Travel,4606.11,UPI,Approved,Tinashire,2023,5,12
+103176,4961,2023-05-13,Online,BestBuy,Clothing,4352.4,UPI,Approved,Clarkland,2023,5,13
+103183,1124,2023-05-13,Online,Amazon,Clothing,4157.62,PayPal,Pending,Lake Warren,2023,5,13
+103204,4303,2023-05-14,Online,Uber,Entertainment,4047.62,Debit Card,Approved,East Jackborough,2023,5,14
+103215,3623,2023-05-14,Online,BestBuy,Entertainment,3257.2,Debit Card,Pending,Jacksonfurt,2023,5,14
+103225,2814,2023-05-15,Online,Target,Dining,3924.87,Debit Card,Approved,Hallland,2023,5,15
+103230,2076,2023-05-15,Online,BestBuy,Travel,3038.09,Debit Card,Approved,Roberttown,2023,5,15
+103231,1618,2023-05-15,Online,Walmart,Clothing,3498.84,Credit Card,Approved,Port Jamesland,2023,5,15
+103235,1384,2023-05-15,Online,Amazon,Travel,3269.52,Debit Card,Approved,East Emilybury,2023,5,15
+103241,3643,2023-05-16,Online,Uber,Dining,4065.41,Credit Card,Approved,Craigside,2023,5,16
+103261,1510,2023-05-16,Online,Amazon,Electronics,3444.91,PayPal,Approved,Kellyport,2023,5,16
+103274,4915,2023-05-17,Online,Netflix,Entertainment,4318.74,Debit Card,Approved,New Brittany,2023,5,17
+103282,4429,2023-05-17,Online,Walmart,Electronics,4448.52,Credit Card,Approved,Santanamouth,2023,5,17
+103298,1189,2023-05-18,Online,Amazon,Dining,3338.48,Credit Card,Approved,Rosemouth,2023,5,18
+103303,4756,2023-05-18,Online,Apple Store,Clothing,3202.33,Debit Card,Approved,Rachelton,2023,5,18
+103317,3191,2023-05-19,Online,Apple Store,Entertainment,4732.99,Credit Card,Approved,South Jesusport,2023,5,19
+103339,2046,2023-05-20,Online,Amazon,Clothing,4448.81,PayPal,Approved,West Jenniferland,2023,5,20
+103357,2894,2023-05-20,Online,Uber,Entertainment,3637.74,UPI,Declined,Oliverview,2023,5,20
+103360,1785,2023-05-21,Online,Walmart,Groceries,3465.23,Credit Card,Approved,New Jesse,2023,5,21
+103386,1557,2023-05-22,Online,Netflix,Groceries,3255.23,UPI,Approved,Iantown,2023,5,22
+103388,2582,2023-05-22,Online,Amazon,Clothing,3249.26,PayPal,Declined,South Johnport,2023,5,22
+103414,1474,2023-05-23,Online,Uber,Electronics,3967.55,PayPal,Approved,Sharonchester,2023,5,23
+103433,4615,2023-05-24,Online,Netflix,Dining,3919.4,UPI,Approved,Rogersbury,2023,5,24
+103434,1694,2023-05-24,Online,Netflix,Entertainment,3900.51,Debit Card,Approved,Lake Pamelabury,2023,5,24
+103439,3205,2023-05-24,Online,Target,Electronics,4120.41,Debit Card,Approved,South Carolyntown,2023,5,24
+103462,1374,2023-05-25,Online,Target,Entertainment,4738.84,PayPal,Approved,Brittanychester,2023,5,25
+103467,1323,2023-05-25,Online,Amazon,Clothing,4944.29,PayPal,Approved,Bensonport,2023,5,25
+103475,3228,2023-05-25,Online,Amazon,Groceries,3945.2,Debit Card,Approved,Simmonsburgh,2023,5,25
+103484,2209,2023-05-26,Online,Target,Dining,3868.75,Debit Card,Approved,Barnesland,2023,5,26
+103491,4031,2023-05-26,Online,BestBuy,Dining,4356.92,Credit Card,Approved,South Brookechester,2023,5,26
+103500,3003,2023-05-26,Online,Apple Store,Groceries,4508.25,PayPal,Approved,Ericberg,2023,5,26
+103504,2073,2023-05-27,Online,Uber,Entertainment,4550.89,Debit Card,Approved,West Scott,2023,5,27
+103522,4700,2023-05-27,Online,BestBuy,Dining,4143.35,UPI,Approved,East Latashaburgh,2023,5,27
+103544,4049,2023-05-28,Online,Walmart,Electronics,4066.37,UPI,Approved,Hollyton,2023,5,28
+103549,2536,2023-05-28,Online,Netflix,Dining,4238.62,PayPal,Approved,Catherineville,2023,5,28
+103560,1304,2023-05-29,Online,Amazon,Clothing,3373.04,PayPal,Approved,South Tammy,2023,5,29
+103565,1946,2023-05-29,Online,Target,Clothing,4957.74,PayPal,Approved,South Andrewmouth,2023,5,29
+103578,4373,2023-05-30,Online,Walmart,Groceries,4521.49,PayPal,Declined,South Christinachester,2023,5,30
+103583,1445,2023-05-30,Online,Amazon,Clothing,4513.67,UPI,Approved,Andrewville,2023,5,30
+103584,1609,2023-05-30,Online,Apple Store,Dining,3121.42,Credit Card,Pending,Lindaville,2023,5,30
+103588,2442,2023-05-30,Online,Apple Store,Clothing,3884.83,Debit Card,Approved,South Kristen,2023,5,30
+103597,2209,2023-05-30,Online,BestBuy,Groceries,3595.48,UPI,Approved,Smithfort,2023,5,30
+103600,4419,2023-05-31,Online,Apple Store,Electronics,4311.16,Credit Card,Approved,Kristinside,2023,5,31
+103617,1868,2023-05-31,Online,Amazon,Electronics,3538.94,Credit Card,Approved,Lake Monicaside,2023,5,31
+103639,4635,2023-06-01,Online,Netflix,Dining,4326.78,PayPal,Approved,Peterport,2023,6,1
+103642,2517,2023-06-01,Online,Netflix,Dining,3163.59,PayPal,Approved,Tylermouth,2023,6,1
+103658,4851,2023-06-02,Online,Uber,Electronics,3567.64,Debit Card,Approved,Port Roberto,2023,6,2
+103659,2057,2023-06-02,Online,Apple Store,Dining,3796.69,Credit Card,Approved,West Zacharyfurt,2023,6,2
+103660,4676,2023-06-02,Online,Netflix,Entertainment,4273.25,Credit Card,Approved,Daleview,2023,6,2
+103667,4556,2023-06-02,Online,BestBuy,Clothing,4253.35,UPI,Approved,Humphreyburgh,2023,6,2
+103673,3643,2023-06-03,Online,Uber,Entertainment,3997.53,UPI,Approved,Stevensonmouth,2023,6,3
+103690,3506,2023-06-03,Online,Amazon,Entertainment,4922.85,Credit Card,Approved,New James,2023,6,3
+103691,4268,2023-06-03,Online,Amazon,Groceries,3728.1,UPI,Approved,Lake Amanda,2023,6,3
+103701,2706,2023-06-04,Online,Uber,Dining,3440.53,Credit Card,Approved,North Eduardo,2023,6,4
+103708,3342,2023-06-04,Online,Walmart,Groceries,4570.85,Credit Card,Approved,Rosefurt,2023,6,4
+103709,1708,2023-06-04,Online,Netflix,Dining,3935.25,UPI,Approved,Barrettshire,2023,6,4
+103714,1891,2023-06-04,Online,Target,Dining,3559.01,PayPal,Approved,New Kimberlyside,2023,6,4
+103719,3305,2023-06-04,Online,Netflix,Travel,4212.99,PayPal,Declined,Kerryville,2023,6,4
+103738,4667,2023-06-05,Online,Walmart,Groceries,4470.24,Debit Card,Approved,Davisstad,2023,6,5
+103751,3594,2023-06-06,Online,BestBuy,Dining,3623.01,Debit Card,Approved,West Mallory,2023,6,6
+103774,1247,2023-06-07,Online,Netflix,Groceries,3328.36,UPI,Approved,Rossmouth,2023,6,7
+103776,4458,2023-06-07,Online,Walmart,Travel,4682.67,PayPal,Approved,Stephenberg,2023,6,7
+103787,1082,2023-06-07,Online,Netflix,Groceries,4069.96,Debit Card,Approved,West Stevenville,2023,6,7
+103793,1512,2023-06-08,Online,Uber,Groceries,4762.64,Credit Card,Approved,Jasontown,2023,6,8
+103805,1507,2023-06-08,Online,Target,Entertainment,3750.86,Debit Card,Approved,South Kimberlyburgh,2023,6,8
+103818,2012,2023-06-09,Online,Uber,Electronics,3243.7,UPI,Approved,Lake Brandonstad,2023,6,9
+103819,4465,2023-06-09,Online,Walmart,Electronics,4836.83,PayPal,Approved,New Elizabeth,2023,6,9
+103821,3166,2023-06-09,Online,Netflix,Entertainment,3302.07,Credit Card,Approved,Danielsmouth,2023,6,9
+103840,4009,2023-06-10,Online,Amazon,Travel,4473.0,UPI,Approved,Carrfurt,2023,6,10
+103856,3624,2023-06-10,Online,BestBuy,Entertainment,3682.54,Credit Card,Approved,New Suzanne,2023,6,10
+103857,3484,2023-06-10,Online,Walmart,Electronics,3015.49,PayPal,Approved,New Rachel,2023,6,10
+103861,1175,2023-06-10,Online,Apple Store,Groceries,4119.12,Debit Card,Approved,Deniseborough,2023,6,10
+103863,2185,2023-06-10,Online,BestBuy,Groceries,4575.69,PayPal,Approved,Solomonport,2023,6,10
+103884,2630,2023-06-11,Online,Uber,Travel,4241.11,Debit Card,Approved,North Jeromeborough,2023,6,11
+103886,4817,2023-06-11,Online,Target,Clothing,4039.28,Credit Card,Approved,Annland,2023,6,11
+103887,4812,2023-06-11,Online,Walmart,Electronics,3503.45,Credit Card,Declined,Robinsonbury,2023,6,11
+103902,1329,2023-06-12,Online,Target,Travel,4111.77,Debit Card,Approved,Barrettshire,2023,6,12
+103926,3117,2023-06-13,Online,Uber,Electronics,3639.26,Credit Card,Approved,New Timothyberg,2023,6,13
+103938,2148,2023-06-14,Online,Amazon,Entertainment,4333.83,PayPal,Approved,New Juliestad,2023,6,14
+103940,1052,2023-06-14,Online,Walmart,Groceries,4925.09,UPI,Approved,Lake Alicia,2023,6,14
+103944,3312,2023-06-14,Online,Target,Travel,4718.01,Credit Card,Declined,East Amy,2023,6,14
+103951,2957,2023-06-14,Online,BestBuy,Travel,3995.35,UPI,Approved,Timothyside,2023,6,14
+103968,4027,2023-06-15,Online,Netflix,Dining,3220.5,Debit Card,Approved,Nicoleshire,2023,6,15
+103976,1670,2023-06-15,Online,Uber,Dining,3100.51,Credit Card,Approved,South Brittany,2023,6,15
+103984,3462,2023-06-16,Online,Target,Dining,3891.78,Debit Card,Approved,Michelleborough,2023,6,16
+103995,3160,2023-06-16,Online,Uber,Clothing,4225.81,PayPal,Declined,Darinview,2023,6,16
+104008,2136,2023-06-17,Online,Amazon,Clothing,3487.76,UPI,Approved,Ashleyview,2023,6,17
+104015,1140,2023-06-17,Online,Target,Entertainment,4114.74,Debit Card,Approved,Jenkinsville,2023,6,17
+104031,3847,2023-06-17,Online,BestBuy,Groceries,3346.2,PayPal,Approved,Adamport,2023,6,17
+104037,4595,2023-06-18,Online,Apple Store,Travel,4396.56,PayPal,Approved,Nicoleport,2023,6,18
+104040,1075,2023-06-18,Online,Amazon,Groceries,3305.93,PayPal,Approved,Christensenfort,2023,6,18
+104048,4745,2023-06-18,Online,Amazon,Groceries,3176.54,UPI,Approved,Juliabury,2023,6,18
+104050,1727,2023-06-18,Online,Amazon,Dining,4436.69,UPI,Approved,Scottside,2023,6,18
+104076,4174,2023-06-19,Online,Walmart,Travel,3504.12,Credit Card,Approved,Port Heatherfurt,2023,6,19
+104102,3319,2023-06-20,Online,Target,Clothing,3227.54,Debit Card,Approved,Lake Gregory,2023,6,20
+104114,4209,2023-06-21,Online,Amazon,Entertainment,4672.89,Debit Card,Approved,North Gregoryfort,2023,6,21
+104145,3321,2023-06-22,Online,Walmart,Clothing,3160.07,UPI,Declined,Padillamouth,2023,6,22
+104147,2545,2023-06-22,Online,BestBuy,Electronics,3716.45,Credit Card,Approved,New Luketon,2023,6,22
+104153,4965,2023-06-23,Online,Amazon,Electronics,4264.97,Debit Card,Declined,Michaelland,2023,6,23
+104163,1283,2023-06-23,Online,Walmart,Electronics,3210.41,Credit Card,Approved,Chanburgh,2023,6,23
+104165,3956,2023-06-23,Online,Uber,Clothing,4898.72,Debit Card,Approved,East Courtneymouth,2023,6,23
+104172,1010,2023-06-23,Online,Amazon,Electronics,4442.48,Debit Card,Approved,Kevinmouth,2023,6,23
+104175,3727,2023-06-23,Online,Walmart,Entertainment,3478.35,Credit Card,Approved,South Luke,2023,6,23
+104187,1524,2023-06-24,Online,Target,Travel,3254.57,Credit Card,Approved,Smithburgh,2023,6,24
+104205,3460,2023-06-25,Online,Walmart,Travel,3093.07,Debit Card,Approved,Port Heather,2023,6,25
+104217,3713,2023-06-25,Online,Uber,Clothing,4992.68,Debit Card,Approved,Muellerfort,2023,6,25
+104221,4184,2023-06-25,Online,BestBuy,Electronics,3940.27,Debit Card,Approved,Port Elizabeth,2023,6,25
+104234,1471,2023-06-26,Online,Target,Dining,3348.98,Debit Card,Approved,Lake Sallyborough,2023,6,26
+104245,4315,2023-06-26,Online,Uber,Groceries,3436.48,UPI,Approved,East Tiffany,2023,6,26
+104247,3304,2023-06-26,Online,Apple Store,Entertainment,3465.69,UPI,Approved,New Zachary,2023,6,26
+104252,2902,2023-06-27,Online,BestBuy,Dining,3451.81,Debit Card,Approved,Perezside,2023,6,27
+104260,4074,2023-06-27,Online,Apple Store,Electronics,4589.48,PayPal,Approved,Ortizberg,2023,6,27
+104262,3738,2023-06-27,Online,Apple Store,Dining,4690.91,Credit Card,Approved,Port Michelle,2023,6,27
+104267,2724,2023-06-27,Online,Target,Clothing,3737.47,Credit Card,Approved,New Heatherchester,2023,6,27
+104270,2807,2023-06-27,Online,Walmart,Groceries,3834.34,Credit Card,Approved,East Angelamouth,2023,6,27
+104281,4075,2023-06-28,Online,Netflix,Entertainment,4403.11,PayPal,Approved,New Russell,2023,6,28
+104289,2145,2023-06-28,Online,Uber,Clothing,4764.35,UPI,Approved,Phyllisport,2023,6,28
+104290,2338,2023-06-28,Online,Netflix,Electronics,3126.47,PayPal,Approved,Melissachester,2023,6,28
+104296,3443,2023-06-29,Online,Amazon,Travel,3353.06,Debit Card,Approved,South Lauren,2023,6,29
+104304,2820,2023-06-29,Online,Walmart,Groceries,3756.35,Credit Card,Declined,Port Jenniferstad,2023,6,29
+104305,1234,2023-06-29,Online,Amazon,Travel,4431.3,Credit Card,Pending,West Angela,2023,6,29
+104317,2464,2023-06-29,Online,Apple Store,Dining,4819.7,Credit Card,Approved,Brandonfort,2023,6,29
+104371,1926,2023-07-02,Online,Netflix,Dining,4744.15,UPI,Approved,Port Johnathanton,2023,7,2
+104412,2610,2023-07-03,Online,Walmart,Clothing,3361.57,Debit Card,Approved,South Brianaville,2023,7,3
+104425,3266,2023-07-04,Online,Target,Dining,4299.88,UPI,Approved,Wilsonburgh,2023,7,4
+104427,3390,2023-07-04,Online,Target,Clothing,3121.77,UPI,Approved,Cynthiaville,2023,7,4
+104442,4641,2023-07-05,Online,Uber,Electronics,3240.89,Credit Card,Approved,West Royborough,2023,7,5
+104445,2195,2023-07-05,Online,Amazon,Clothing,4500.72,UPI,Approved,New Cheyenne,2023,7,5
+104450,2999,2023-07-05,Online,Target,Travel,4135.76,UPI,Declined,West Jenniferland,2023,7,5
+104456,1561,2023-07-05,Online,Uber,Electronics,4308.77,Credit Card,Approved,Jeremyton,2023,7,5
+104458,4874,2023-07-05,Online,Apple Store,Groceries,3096.69,UPI,Approved,Michaelville,2023,7,5
+104478,2072,2023-07-06,Online,Target,Electronics,4948.7,UPI,Approved,Lake Williamview,2023,7,6
+104483,2319,2023-07-06,Online,Uber,Entertainment,3853.25,PayPal,Approved,West Lisa,2023,7,6
+104486,4773,2023-07-06,Online,Amazon,Travel,3962.15,UPI,Approved,Port Jonathanhaven,2023,7,6
+104493,4364,2023-07-07,Online,Walmart,Groceries,3134.29,PayPal,Approved,South Lauraland,2023,7,7
+104506,4511,2023-07-07,Online,Target,Groceries,3945.86,Debit Card,Approved,South Bradley,2023,7,7
+104511,4699,2023-07-07,Online,Uber,Electronics,3130.72,UPI,Approved,Jerryton,2023,7,7
+104518,2523,2023-07-08,Online,Target,Electronics,3312.71,Credit Card,Approved,North Pamela,2023,7,8
+104520,3224,2023-07-08,Online,Walmart,Groceries,4969.52,Credit Card,Approved,Velasquezberg,2023,7,8
+104521,1254,2023-07-08,Online,Uber,Entertainment,3913.2,Debit Card,Approved,Michelebury,2023,7,8
+104530,2409,2023-07-08,Online,Uber,Travel,4316.33,PayPal,Approved,West Kimberlyhaven,2023,7,8
+104565,3320,2023-07-10,Online,Uber,Groceries,4699.0,Debit Card,Declined,New Emily,2023,7,10
+104570,4618,2023-07-10,Online,Netflix,Clothing,4543.87,Credit Card,Pending,North Anthony,2023,7,10
+104571,4169,2023-07-10,Online,Uber,Dining,3599.65,PayPal,Approved,Robertsfurt,2023,7,10
+104577,2958,2023-07-10,Online,Apple Store,Electronics,3211.89,Credit Card,Approved,Michaelstad,2023,7,10
+104580,2242,2023-07-10,Online,BestBuy,Travel,4606.43,PayPal,Approved,West Natashafurt,2023,7,10
+104581,2367,2023-07-10,Online,Uber,Clothing,4459.58,Debit Card,Declined,South Davidfurt,2023,7,10
+104583,1848,2023-07-10,Online,Apple Store,Entertainment,4725.33,UPI,Approved,West Joshuaview,2023,7,10
+104584,1797,2023-07-11,Online,Target,Travel,4864.24,PayPal,Approved,Port Karinaborough,2023,7,11
+104608,2032,2023-07-12,Online,Netflix,Electronics,3832.9,Credit Card,Approved,Lake Daniel,2023,7,12
+104616,3224,2023-07-12,Online,Apple Store,Travel,3558.98,Credit Card,Approved,Jesusshire,2023,7,12
+104625,4441,2023-07-12,Online,Netflix,Travel,3424.8,Debit Card,Approved,Raymondfort,2023,7,12
+104630,2679,2023-07-12,Online,Target,Electronics,4600.4,PayPal,Approved,Thomasport,2023,7,12
+104634,2177,2023-07-13,Online,Netflix,Entertainment,4150.55,Credit Card,Approved,North Robertville,2023,7,13
+104662,1638,2023-07-14,Online,Target,Groceries,4647.37,PayPal,Approved,Sarahchester,2023,7,14
+104663,2029,2023-07-14,Online,Walmart,Entertainment,4087.14,UPI,Declined,South Beckyshire,2023,7,14
+104676,2508,2023-07-14,Online,Netflix,Entertainment,3525.8,Credit Card,Approved,South Michaelberg,2023,7,14
+104679,1360,2023-07-14,Online,Netflix,Electronics,4491.91,UPI,Declined,Elizabethtown,2023,7,14
+104681,4842,2023-07-15,Online,BestBuy,Groceries,4985.36,Debit Card,Approved,Ruizton,2023,7,15
+104690,1286,2023-07-15,Online,Apple Store,Clothing,3494.44,Debit Card,Approved,Smithmouth,2023,7,15
+104698,3884,2023-07-15,Online,Walmart,Dining,3039.07,Debit Card,Approved,Williamsview,2023,7,15
+104699,4431,2023-07-15,Online,Amazon,Dining,4519.63,Credit Card,Approved,Wuchester,2023,7,15
+104703,3076,2023-07-15,Online,Uber,Travel,3497.47,Debit Card,Approved,Carrollchester,2023,7,15
+104749,3760,2023-07-17,Online,Netflix,Entertainment,3596.28,Debit Card,Approved,Petersonfurt,2023,7,17
+104761,2065,2023-07-18,Online,BestBuy,Travel,4994.28,Debit Card,Approved,East Stephenchester,2023,7,18
+104765,3257,2023-07-18,Online,Walmart,Clothing,3058.86,PayPal,Approved,West Joannchester,2023,7,18
+104779,4233,2023-07-19,Online,BestBuy,Electronics,3081.36,PayPal,Pending,New Stephen,2023,7,19
+104792,3164,2023-07-19,Online,Netflix,Electronics,3081.62,Debit Card,Approved,North Matthew,2023,7,19
+104793,1650,2023-07-19,Online,Walmart,Clothing,3807.49,UPI,Approved,Lake Sydneyborough,2023,7,19
+104815,3534,2023-07-20,Online,Netflix,Dining,4529.45,Debit Card,Approved,West Jillchester,2023,7,20
+104828,4978,2023-07-21,Online,Uber,Groceries,3919.72,PayPal,Approved,Port Dannyberg,2023,7,21
+104836,3872,2023-07-21,Online,Netflix,Travel,4442.43,Credit Card,Approved,Port Jessica,2023,7,21
+104837,3605,2023-07-21,Online,Apple Store,Groceries,4397.25,PayPal,Approved,Laurastad,2023,7,21
+104848,4252,2023-07-22,Online,Apple Store,Electronics,4059.69,UPI,Approved,Christophermouth,2023,7,22
+104862,4634,2023-07-22,Online,Apple Store,Clothing,3139.74,Credit Card,Approved,Kramermouth,2023,7,22
+104866,2410,2023-07-22,Online,Walmart,Clothing,3445.48,PayPal,Approved,Johnmouth,2023,7,22
+104871,4557,2023-07-22,Online,Apple Store,Entertainment,3037.15,Debit Card,Approved,Stephenview,2023,7,22
+104881,4598,2023-07-23,Online,Netflix,Electronics,4771.83,UPI,Approved,East Angelicaville,2023,7,23
+104884,4908,2023-07-23,Online,Target,Clothing,4040.07,Debit Card,Approved,Josephport,2023,7,23
+104886,3010,2023-07-23,Online,Uber,Travel,3527.13,Debit Card,Approved,Port Andrea,2023,7,23
+104892,2028,2023-07-23,Online,Uber,Dining,4244.21,UPI,Declined,South Amy,2023,7,23
+104902,4932,2023-07-24,Online,Apple Store,Groceries,3921.57,Credit Card,Approved,Brownfort,2023,7,24
+104904,2729,2023-07-24,Online,BestBuy,Groceries,3374.52,Credit Card,Approved,New Ashley,2023,7,24
+104905,2285,2023-07-24,Online,Netflix,Clothing,4940.87,UPI,Approved,South Kristy,2023,7,24
+104911,3110,2023-07-24,Online,BestBuy,Entertainment,4060.74,PayPal,Approved,South Rebekahside,2023,7,24
+104924,2036,2023-07-25,Online,Netflix,Dining,3456.29,UPI,Approved,Bauerport,2023,7,25
+104930,2910,2023-07-25,Online,Target,Groceries,3292.15,Credit Card,Approved,Ericburgh,2023,7,25
+104932,4406,2023-07-25,Online,Amazon,Entertainment,4298.0,UPI,Approved,East Hannah,2023,7,25
+104933,3232,2023-07-25,Online,BestBuy,Clothing,4051.45,Debit Card,Approved,Mayville,2023,7,25
+104934,1945,2023-07-25,Online,Apple Store,Clothing,4596.1,Credit Card,Declined,North Andrewmouth,2023,7,25
+104942,4305,2023-07-25,Online,Netflix,Entertainment,3961.44,Credit Card,Pending,Nelsonton,2023,7,25
+104968,3186,2023-07-27,Online,Netflix,Electronics,3083.6,PayPal,Pending,West Charlotteside,2023,7,27
+104979,2295,2023-07-27,Online,Target,Dining,3897.83,UPI,Declined,South Rachelside,2023,7,27
+104989,2517,2023-07-27,Online,Target,Groceries,3434.61,Credit Card,Approved,Port Nathan,2023,7,27
+105005,2822,2023-07-28,Online,Target,Travel,4111.36,PayPal,Approved,Lake Hector,2023,7,28
+105014,2216,2023-07-28,Online,Netflix,Entertainment,4655.41,UPI,Approved,Andersonberg,2023,7,28
+105024,1016,2023-07-29,Online,Uber,Groceries,3576.43,Credit Card,Approved,Jenniferburgh,2023,7,29
+105056,4458,2023-07-30,Online,BestBuy,Electronics,4171.68,Credit Card,Approved,Shelbyfurt,2023,7,30
+105068,4375,2023-07-31,Online,Target,Groceries,3163.23,Debit Card,Approved,West Mariobury,2023,7,31
+105077,1356,2023-07-31,Online,BestBuy,Entertainment,3222.14,Debit Card,Approved,Lake Zacharymouth,2023,7,31
+105094,4765,2023-08-01,Online,Apple Store,Dining,3479.79,PayPal,Approved,Lake Susanhaven,2023,8,1
+105128,1236,2023-08-02,Online,Target,Entertainment,4611.32,PayPal,Approved,Lake Colleen,2023,8,2
+105138,1173,2023-08-03,Online,Target,Groceries,4336.33,PayPal,Approved,West Michael,2023,8,3
+105172,1283,2023-08-04,Online,Walmart,Clothing,4009.47,Debit Card,Approved,Port Todd,2023,8,4
+105187,2706,2023-08-05,Online,Netflix,Clothing,4924.01,Debit Card,Approved,South Robertport,2023,8,5
+105189,3740,2023-08-05,Online,Netflix,Clothing,3662.39,UPI,Pending,Port Dustinhaven,2023,8,5
+105190,1572,2023-08-05,Online,Uber,Dining,4513.95,Debit Card,Approved,Henryland,2023,8,5
+105194,3462,2023-08-05,Online,BestBuy,Electronics,4234.62,UPI,Approved,North Anthonyfort,2023,8,5
+105198,4716,2023-08-05,Online,Uber,Groceries,3845.31,PayPal,Approved,Torresmouth,2023,8,5
+105222,1952,2023-08-06,Online,BestBuy,Groceries,4228.18,PayPal,Approved,West Amber,2023,8,6
+105226,1589,2023-08-06,Online,Apple Store,Electronics,4864.99,PayPal,Approved,South Ronaldchester,2023,8,6
+105228,3170,2023-08-06,Online,BestBuy,Groceries,3328.48,Credit Card,Approved,Haileyside,2023,8,6
+105237,4180,2023-08-07,Online,Walmart,Electronics,4062.88,UPI,Approved,Edwardsstad,2023,8,7
+105242,1890,2023-08-07,Online,Walmart,Dining,3929.68,Debit Card,Approved,Lake Paulastad,2023,8,7
+105249,3242,2023-08-07,Online,BestBuy,Groceries,3153.07,UPI,Approved,Brittanyville,2023,8,7
+105264,3858,2023-08-08,Online,Walmart,Electronics,4967.65,Debit Card,Approved,South Deniseborough,2023,8,8
+105265,4800,2023-08-08,Online,Target,Entertainment,4840.03,PayPal,Declined,Lauramouth,2023,8,8
+105272,3221,2023-08-08,Online,Amazon,Groceries,3598.97,UPI,Approved,South Laura,2023,8,8
+105276,4357,2023-08-08,Online,Netflix,Groceries,4063.3,Debit Card,Approved,South Daniel,2023,8,8
+105281,2158,2023-08-09,Online,BestBuy,Dining,4599.26,PayPal,Approved,West Jeremy,2023,8,9
+105287,3804,2023-08-09,Online,Uber,Clothing,4279.66,Debit Card,Approved,West Johnny,2023,8,9
+105292,1785,2023-08-09,Online,Target,Travel,4008.0,PayPal,Approved,Millerland,2023,8,9
+105294,1751,2023-08-09,Online,BestBuy,Clothing,3528.06,Debit Card,Approved,Katherineville,2023,8,9
+105301,2260,2023-08-09,Online,Netflix,Dining,4588.87,UPI,Approved,Taylormouth,2023,8,9
+105302,1755,2023-08-09,Online,Walmart,Clothing,4125.59,Credit Card,Approved,Williamstown,2023,8,9
+105306,1360,2023-08-10,Online,Uber,Entertainment,3946.83,Debit Card,Approved,Wrightton,2023,8,10
+105309,2919,2023-08-10,Online,Amazon,Electronics,3350.79,PayPal,Approved,Wileyland,2023,8,10
+105311,1759,2023-08-10,Online,BestBuy,Travel,3311.33,Credit Card,Approved,Sarahland,2023,8,10
+105314,2100,2023-08-10,Online,Walmart,Entertainment,4885.09,Debit Card,Approved,Christinaton,2023,8,10
+105318,3289,2023-08-10,Online,Uber,Electronics,3659.87,Credit Card,Approved,New Emily,2023,8,10
+105326,1662,2023-08-10,Online,Target,Electronics,4020.44,Credit Card,Approved,South Adrianaburgh,2023,8,10
+105328,3065,2023-08-11,Online,BestBuy,Dining,3174.42,Debit Card,Approved,South Kim,2023,8,11
+105341,2011,2023-08-11,Online,Apple Store,Dining,4532.78,Credit Card,Approved,Allenland,2023,8,11
+105381,1227,2023-08-13,Online,Amazon,Electronics,3823.68,Credit Card,Approved,Rogersview,2023,8,13
+105395,3551,2023-08-13,Online,Target,Dining,4540.8,Credit Card,Pending,Floresview,2023,8,13
+105446,4468,2023-08-15,Online,Walmart,Dining,4124.7,Credit Card,Declined,Cartermouth,2023,8,15
+105461,1140,2023-08-16,Online,Apple Store,Entertainment,4027.18,PayPal,Approved,South Lorichester,2023,8,16
+105474,4692,2023-08-17,Online,BestBuy,Travel,3515.15,PayPal,Approved,Molinaton,2023,8,17
+105487,4593,2023-08-17,Online,Amazon,Travel,3707.66,Credit Card,Approved,Dukeview,2023,8,17
